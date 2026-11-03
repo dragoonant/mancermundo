@@ -1,136 +1,136 @@
 {
   "goliath-forge-tyrant-chainaxe": {
-    "prompt": "Goliath Forge Tyrant with chainaxe and stub gun, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Forge Tyrant with chainaxe and stub gun, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.45,
     "base": 25
   },
   "goliath-forge-tyrant-renderizer": {
-    "prompt": "Goliath Forge Tyrant with 'renderizer' serrated axe and stub gun, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Forge Tyrant with 'renderizer' serrated axe and stub gun, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.45,
     "base": 25
   },
   "goliath-stimmer-pulveriser-paired": {
-    "prompt": "Goliath Stimmer with paired 'pulveriser' serrated axe and stub gun, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Stimmer with paired 'pulveriser' serrated axe and stub gun, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.4,
     "base": 25
   },
   "goliath-forge-boss-combat-shotgun": {
-    "prompt": "Goliath Forge Boss with combat shotgun (salvo & shredder) and axe, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Forge Boss with combat shotgun (salvo & shredder) and axe, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.4,
     "base": 25
   },
   "goliath-forge-boss-boltgun": {
-    "prompt": "Goliath Forge Boss with boltgun and chainaxe, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Forge Boss with boltgun and chainaxe, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.4,
     "base": 25
   },
   "goliath-bruiser-boltgun": {
-    "prompt": "Goliath Bruiser with boltgun and knife, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Bruiser with boltgun and knife, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.35,
     "base": 25
   },
   "goliath-bruiser-stub-cannon": {
-    "prompt": "Goliath Bruiser with stub cannon and axe, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Bruiser with stub cannon and axe, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.35,
     "base": 25
   },
   "goliath-bruiser-combat-shotgun": {
-    "prompt": "Goliath Bruiser with combat shotgun (salvo & shredder), super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Bruiser with combat shotgun (salvo & shredder), highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.35,
     "base": 25
   },
   "goliath-bruiser-specialist-grenade-launcher": {
-    "prompt": "Goliath Bruiser (Specialist) with grenade launcher (frag & krak) and stub gun, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Bruiser (Specialist) with grenade launcher (frag & krak) and stub gun, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.35,
     "base": 25
   },
   "goliath-bully-brute-cleaver": {
-    "prompt": "Goliath Bully with brute cleaver and stub gun, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Bully with brute cleaver and stub gun, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 0.95,
     "base": 25
   },
   "goliath-bully-brute-cleaver-b": {
-    "prompt": "Goliath Bully with brute cleaver and stub gun, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Bully with brute cleaver and stub gun, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 0.95,
     "base": 25
   },
   "goliath-bully-axe": {
-    "prompt": "Goliath Bully with axe and stub gun, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Bully with axe and stub gun, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 0.95,
     "base": 25
   },
   "goliath-forge-born-knife": {
-    "prompt": "Goliath Forge-born with knife and stub gun, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Forge-born with knife and stub gun, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 0.95,
     "base": 25
   },
   "goliath-forge-born-knife-b": {
-    "prompt": "Goliath Forge-born with knife and stub gun, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Goliath Forge-born with knife and stub gun, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 0.95,
     "base": 25
   },
   "escher-queen-plasma-pistol": {
-    "prompt": "Escher Queen with plasma pistol and power sword, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Queen with plasma pistol and power sword, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.25,
     "base": 25
   },
   "escher-queen-lasgun-shock-whip": {
-    "prompt": "Escher Queen with lasgun and shock whip, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Queen with lasgun and shock whip, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.25,
     "base": 25
   },
   "escher-matriarch-lasgun": {
-    "prompt": "Escher Matriarch with lasgun and shock whip, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Matriarch with lasgun and shock whip, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.2,
     "base": 25
   },
   "escher-matriarch-boltgun": {
-    "prompt": "Escher Matriarch with boltgun and stiletto sword, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Matriarch with boltgun and stiletto sword, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.2,
     "base": 25
   },
   "escher-death-maiden-needle-pistol": {
-    "prompt": "Escher Death-Maiden with needle pistol and stiletto sword, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Death-Maiden with needle pistol and stiletto sword, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.2,
     "base": 25
   },
   "escher-sister-specialist-grenade-launcher": {
-    "prompt": "Escher Sister (Specialist) with grenade launcher (frag & krak) and stub gun, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Sister (Specialist) with grenade launcher (frag & krak) and stub gun, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.15,
     "base": 25
   },
   "escher-sister-specialist-needle-rifle": {
-    "prompt": "Escher Sister (Specialist) with needle rifle and stub gun, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Sister (Specialist) with needle rifle and stub gun, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.15,
     "base": 25
   },
   "escher-sister-lasgun": {
-    "prompt": "Escher Sister with lasgun and flak armour, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Sister with lasgun and flak armour, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.15,
     "base": 25
   },
   "escher-sister-lasgun-b": {
-    "prompt": "Escher Sister with lasgun and flak armour, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Sister with lasgun and flak armour, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 1.15,
     "base": 25
   },
   "escher-wyld-runner-wyld-bow": {
-    "prompt": "Escher Wyld Runner with wyld bow and chainsword, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Wyld Runner with wyld bow and chainsword, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 0.95,
     "base": 25
   },
   "escher-wyld-runner-wyld-bow-b": {
-    "prompt": "Escher Wyld Runner with wyld bow and chainsword, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Wyld Runner with wyld bow and chainsword, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 0.95,
     "base": 25
   },
   "escher-little-sister-stub-gun-knife": {
-    "prompt": "Escher Little Sister with stub gun and knife, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Little Sister with stub gun and knife, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 0.95,
     "base": 25
   },
   "escher-little-sister-stub-gun-knife-b": {
-    "prompt": "Escher Little Sister with stub gun and knife, super-deformed heroic body, weapons in hand, dynamic pose",
+    "prompt": "Escher Little Sister with stub gun and knife, highly detailed painted-miniature heroic body about 2.8 head-heights tall, very broad armoured shoulders, stern face, weapons in hand, dynamic pose",
     "height": 0.95,
     "base": 25
   }

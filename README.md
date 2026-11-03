@@ -1,6 +1,6 @@
 # Mancermundo
 
-An unofficial, non-commercial fan project: a 3D browser skirmish game based on the rules of Necromunda, with original MGSD-style figures. Goliath vs Escher on a Zone Mortalis board, player vs AI or hotseat.
+An unofficial, non-commercial fan project: a 3D browser skirmish game based on the rules of Necromunda, with original painted-miniature-style figures. Goliath vs Escher on a Zone Mortalis board, player vs AI or hotseat.
 
 Play: https://dragoonant.github.io/mancermundo/
 
